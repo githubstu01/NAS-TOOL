@@ -1,0 +1,4 @@
+github.com/google/uuid v1.6.0 h1:NIvaJDMOsjHA8n1jAhLSgzrAzy1Hgr+hNrb57e+94F0=
+github.com/google/uuid v1.6.0/go.mod h1:TIyPZe4MgqvfeYDBFedMoGGpEw/LqOeaOT+nhxU+yHo=
+github.com/halalcloud/golang-sdk-lite v0.0.0-20251021182010-479b86bf8c0f h1:IOvViRI1dNb4kDDPbjtGO53X7NrYH8EaxQdnrsupVEQ=
+github.com/halalcloud/golang-sdk-lite v0.0.0-20251021182010-479b86bf8c0f/go.mod h1:8x1h4rm3s8xMcTyJrq848sQ6BJnKzl57mDY4CNshdPM=
